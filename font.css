@@ -1,0 +1,333 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(32,19,19);
+}
+header{
+    padding: 20px;
+    position: sticky;
+    width: 100% 
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+li{
+    font-size: 18px;
+    margin-left: 50px;
+}
+.bo1{
+    margin-left: 28%;   
+    color: aliceblue;
+}
+.bo2{
+    margin-left: 37%;
+}
+.bo3{
+    margin-left: 50%;
+    color: gold;
+}
+.bo4{
+    margin-left: 60%;
+}
+.li1{
+    margin-top: -38px;
+}
+.li2{
+    margin-top: -20px;
+}
+.li3{
+    margin-top: -20px;
+    
+}
+.li4{
+    margin-top: -20px;
+}
+button{
+    margin-left: 85%;
+    padding: 10px 10px;
+    border-radius: 30px;
+    font-size: 21px;
+    background-color: red;
+    color: white;
+}
+.btn{
+    margin-top: -18%;
+}
+button:hover{
+    outline: 2px solid red;
+}
+h1{
+    color: aliceblue;
+    margin-top: -15px;
+    font-size: 60px;
+    font-style: arial;
+    margin-bottom: 20px;
+    padding: ;
+}
+p{
+    font-size: 20px;
+    color: aliceblue;
+    margin-bottom: 50px;
+}
+.sec{
+    padding: 100px 100px;
+}
+.tag{
+    color: gold;
+    text-decoration: underline;
+
+}
+.bar1{
+    position: absolute;
+    left: 20px;
+}
+.bar2{
+    position: absolute;
+    left: 195px;
+}
+
+.bar3{
+    position: absolute;
+    left: 300px;
+}
+.bar4{
+    position: absolute;
+    left: 490px;
+}
+.bar5{
+    color: white;
+    text-decoration: underline;
+    margin-left: 670px;
+    margin-top: 40px;
+}  
+.bar5:hover{
+    
+}
+.ed{
+    color: white;
+    margin-top: 40px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 30px;   
+}
+.ed1:hover{
+    color: gold;
+
+}
+.signup-container{
+    background-color: #2f1c1c;
+    border-radius: 10px;
+    color: white;
+    font-size: 35px;
+    padding: 30px ;
+}
+input{
+    padding: 10px 300px;
+    border-radius: 1px soild;
+    color: white;
+    background-color:#201313;
+}
+.shh{
+    margin-top: -100px;
+}
+.hmm{
+    padding: 60px;
+}
+
+.ayo{
+    color: white;
+    margin-top: 25px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 20px;   
+}
+.yo:hover{
+    color: gold;
+}
+.yo1:hover{
+    color: gold;
+    text-decoration-color: yellow;
+}
+.yo2:hover{
+    color: gold;
+}
+.yo3:hover{
+    color: gold;
+}
+.yo4:hover{
+    color: gold;
+}
+.yo5:hover{
+    color: gold;
+}
+.yo6:hover{
+    color: gold;
+}
+.yo7:hover{
+    color: gold;
+}
+.yo8:hover{
+    color: gold;
+}.yo9:hover{
+    color: gold;
+}.yo10:hover{
+    color: gold;
+}.yo11:hover{
+    color: gold;
+}
+.OLA{
+    font-size: 10px;
+}
+.box{
+    font-size: 50px;
+    color: aliceblue;
+}
+.ipd{
+    color: white;
+    margin-top: 25px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 20px; 
+}
+.ip:hover{
+    color: gold;
+}
+.ip1:hover{
+    color: gold;
+}
+.ip2:hover{
+    color: gold;
+}.ip3:hover{
+    color: gold;
+}
+.ip4:hover{
+    color: gold;
+}
+.ip5:hover{
+    color: gold;
+}
+.pbc{
+    color: white;
+    margin-top: 25px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 20px;
+}
+.pb:hover{color: gold;}
+.pb1:hover{color: gold;}
+.pb2:hover{color: gold;}
+.pb3:hover{color: gold;}
+.pb4:hover{color: gold;}
+.pb5:hover{color: gold;}
+.pb6:hover{color: gold;}
+
+.apc{
+    color: white;
+    margin-top: 25px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 20px;
+}
+.ap:hover{color: gold;}
+.ap1:hover{color: gold;}
+.ap2:hover{ color: gold;}
+
+.abc{
+    color: white;
+    margin-top: 25px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 20px;
+}
+
+.ab:hover{color: gold;}
+.ab1:hover{color: gold;}
+.ab2:hover{color: gold;}
+.ab3:hover{color: gold;}
+.ab4:hover{color: gold;}
+
+.pop{
+    color: white;
+    margin-top: 25px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 20px;
+}
+
+.po:hover{color: gold;}
+.po1:hover{color: gold;}
+.po2:hover{color: gold;}
+
+.wha{
+    color: white;
+    margin-top: 25px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 20px;
+}
+
+.wh:hover{color: gold;}
+.wh1:hover{color: gold;}
+.wh2:hover{color: gold;}
+.wh3:hover{color: gold;}
+.wh4:hover{color: gold;}
+.wh5:hover{color: gold;}
+.wh6:hover{color: gold;}
+.wh7:hover{color: gold;}
+.wh8:hover{color: gold;}
+.wh9:hover{color: gold;}
+
+.mub{
+    color: white;
+    margin-top: 25px;
+    font-size: 25px;
+    font-style: arial;
+    margin-bottom: 20px;
+}
+
+.mu:hover{color: gold;}
+.mu1:hover{color: gold;}
+li{
+    font-size: 18px;
+    margin-left: 50px;}
+
+footer{
+    padding: 40px 20px;
+}
+.sade{
+    flex-basis: 50%;
+}
+.footer-group{
+    flex-basis: 50%;
+    display: flex;
+    gap: 150px;
+    float: right;
+}
+.footer-link{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.footer-link>a{
+    color: white;
+}
+.footer-row1{
+    display: flex;
+}
+.talk{
+    text-decoration: underline;
+    color: yellow;
+}
+.talk:hover{
+    color: gold;
+    
+}
+.footer-group{
+    text-decoration: underline;
+}
+
+
